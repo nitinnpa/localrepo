@@ -4,4 +4,4 @@ metadata:
   name: nginx-deployment
   labels:
     app: nginx
-spec:
+
